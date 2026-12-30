@@ -1,0 +1,111 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.container {
+    width: 78%;
+    min-height: 270px;
+    margin: 76px auto 0;
+    padding: 15px;
+    background-color: white;
+    border: 2px solid #31577d;
+    border-radius: 10px;
+}
+
+h2 {
+    margin: 0;
+    padding: 14px;
+    color: white;
+    background-color: #102e50;
+    border-radius: 7px;
+    font-size: 22px;
+}
+
+.department {
+    margin: 12px 0 20px;
+    color: #555;
+    font-size: 13px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 13px;
+}
+
+th {
+    padding: 12px;
+    color: white;
+    background-color: #2168a5;
+    border: 1px solid white;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #8da5bd;
+}
+
+td:first-child {
+    font-weight: bold;
+    background-color: #e4edf5;
+}
+
+.theory {
+    background-color: #eaf3fb;
+}
+
+.practical {
+    background-color: #d9eee1;
+}
+
+.lunch {
+    margin-top: 12px;
+    padding: 10px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: bold;
+    color: #654600;
+    background-color: #ffe6a8;
+    border: 1px solid #d6b45c;
+    border-radius: 5px;
+}
+
+.note {
+    margin-top: 15px;
+    font-size: 12px;
+    color: #555;
+}
+
+tr:hover td {
+    background-color: #dceafa;
+}
+
+@media (max-width: 1024px) {
+    .container {
+        width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+        margin: 25px auto;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 600px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+}
